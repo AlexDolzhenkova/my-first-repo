@@ -1,1 +1,4 @@
 hello
+git config --global user.name "AlexDolzhenkova"
+git config --global user.email "xp-26@ya.ru"
+bpvty
